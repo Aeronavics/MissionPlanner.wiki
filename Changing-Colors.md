@@ -48,3 +48,8 @@ Does not seem to be a way to change panel colour in code. In order to change the
 **Actions On Theme Change updated**
 When the theme is changed the background of the MainMenu banner and the icon images are updated without the need for restarting Mission Planner. This was done by modifying the file ConfigPlanner.cs and adding to the functionality of CMB_theme_SelectedIndexChanged().
 
+**Layout ComboBox**
+Have changed Advanced View checkbox to a ComboBox called layout. This allows users the ability to add their own custom layout view and to hide/show different features.
+
+  
+
